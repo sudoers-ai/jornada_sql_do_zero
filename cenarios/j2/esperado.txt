@@ -1,0 +1,13 @@
+# O resultado certo, em hash: a consulta-resposta não fica no repositório (feito por scripts/esperado.sh).
+colunas: nome|email
+ordem: nao
+linhas: 9
+1a84dccccca25983
+52641a7de35c8e02
+7cbc90a719c30753
+a325c31d32f2095c
+a9d52db6b05e42ea
+b0892fe47071bbd1
+c837b14056087eed
+e00b2efffcfe9199
+e84a63f26eb19f14

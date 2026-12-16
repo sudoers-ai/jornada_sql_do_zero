@@ -1,0 +1,67 @@
+# ==========================================================================
+# SQL do zero - atalhos
+#
+#   make ajuda      lista tudo
+#
+# Cada alvo e um botao na aba Comandos da Jornada. Os scripts estao em scripts/.
+# O banco roda num container (postgres_sql_do_zero), sem porta aberta na sua
+# maquina: o psql e os scripts entram nele por docker exec.
+# ==========================================================================
+.DEFAULT_GOAL := ajuda
+SHELL := /bin/bash
+CONTAINER := postgres_sql_do_zero
+
+.PHONY: ajuda subir parar psql rodar conferir status limpar cenario dica cenarios testar-cenarios testar-dicas testar-trilha
+
+ajuda:       ## mostra esta ajuda
+	@echo ""
+	@echo "  SQL do zero"
+	@echo "  ---------------------------------------------------------------"
+	@grep -E '^[a-zA-Z0-9_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36mmake %-16s\033[0m %s\n", $$1, $$2}'
+	@echo ""
+
+# ------------------------------------------------------------------ o banco
+subir:       ## sobe o banco PostgreSQL e espera ele ficar pronto (na primeira vez, baixa a imagem)
+	@bash scripts/subir.sh
+
+parar:       ## para o banco; os dados ficam guardados para o proximo make subir
+	@docker compose down
+	@echo -e "\033[92m✅ Banco parado.\033[0m Os dados ficam guardados: make subir volta de onde parou."
+
+psql:        ## abre o psql no banco liga, para explorar (saia com \q)
+	@bash scripts/esperar.sh
+	@docker exec -it $(CONTAINER) psql -P pager=off -U sudoers -d liga
+
+# ------------------------------------------------------------------ trilha
+rodar:       ## roda a sua consulta e mostra o resultado (make rodar e=2; num chamado, make rodar c=j1)
+	@bash scripts/rodar.sh "$(e)" "$(c)"
+
+conferir:    ## fiz certo? uma etapa (make conferir e=1) ou um chamado (make conferir c=j1)
+	@if [ -n "$(c)" ]; then bash scripts/cenario.sh conferir "$(c)"; else bash scripts/conferir.sh $(e); fi
+
+status:      ## onde eu parei? o banco, as etapas e os chamados
+	@bash scripts/status.sh
+
+limpar:      ## APAGA o seu trabalho (meu/ e chamados/) e o banco, para recomecar do zero
+	@bash scripts/limpar.sh
+
+# ---------------------------------------------------------- chamados do dia a dia
+cenario:     ## abre um chamado do dia a dia (make cenario c=j1); c=0 desfaz os abertos
+	@test -n "$(c)" || (echo "uso: make cenario c=j1   (c=0 desfaz os abertos; a lista: make cenarios)" && exit 1)
+	@bash scripts/cenario.sh abrir "$(c)"
+
+dica:        ## a proxima dica de um chamado (make dica c=j1)
+	@test -n "$(c)" || (echo "uso: make dica c=j1" && exit 1)
+	@bash scripts/cenario.sh dica "$(c)"
+
+cenarios:    ## os chamados do dia a dia: abertos, resolvidos e as dicas vistas
+	@bash scripts/cenario.sh listar
+
+testar-cenarios: ## (manutencao) abre, reprova e desfaz cada chamado; s=PASTA testa tambem as solucoes
+	@bash scripts/testar_cenarios.sh $(s)
+
+testar-dicas: ## (manutencao) segue a dica 3 de cada chamado ao pe da letra, numa copia, e confere (c=s1 so um)
+	@bash scripts/testar_dicas.sh $(c)
+
+testar-trilha: ## (manutencao) cada etapa reprova sem a resposta; s=PASTA confere que aprova com PASTA/eN.sql
+	@bash scripts/testar_trilha.sh $(s)

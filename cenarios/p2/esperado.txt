@@ -1,0 +1,7 @@
+# O resultado certo, em hash: a consulta-resposta não fica no repositório (feito por scripts/esperado.sh).
+colunas: uf|frete_medio
+ordem: nao
+linhas: 3
+67d00be29c1adc12
+da181885ad140b9e
+ffeca9a9c52a277f

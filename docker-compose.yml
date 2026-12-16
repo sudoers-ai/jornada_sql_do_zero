@@ -1,0 +1,32 @@
+# ==========================================================================
+# SQL do zero: um PostgreSQL 16 só para você.
+#
+# Nenhuma porta fica aberta na sua máquina: o psql roda DENTRO do container
+# (make psql), e os scripts conversam com ele por docker exec. Assim não há
+# conflito com outro banco que você já tenha rodando.
+# ==========================================================================
+name: jornada_sql_do_zero
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: postgres_sql_do_zero
+    environment:
+      POSTGRES_USER: sudoers
+      POSTGRES_PASSWORD: sudoers
+      POSTGRES_DB: liga
+      # sem "bracketed paste" no psql: veja infra/inputrc
+      INPUTRC: /infra/inputrc
+    volumes:
+      - dados:/var/lib/postgresql/data
+      - ./banco/liga.sql:/docker-entrypoint-initdb.d/liga.sql:ro
+      - ./infra:/infra:ro
+    healthcheck:
+      # -h 127.0.0.1: durante a carga inicial o banco só responde pelo socket
+      test: ["CMD-SHELL", "pg_isready -q -h 127.0.0.1 -U sudoers -d liga"]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+
+volumes:
+  dados:

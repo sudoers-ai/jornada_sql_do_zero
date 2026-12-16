@@ -1,0 +1,24 @@
+# O resultado certo, em hash: a consulta-resposta não fica no repositório (feito por scripts/esperado.sh).
+colunas: id_produto|nome|categoria|preco
+ordem: nao
+linhas: 20
+06c182c0c0ceccb6
+070acd4f2ee6e40e
+111b559b924b42d5
+12da78a8b85c1dd4
+217361b7755ad4de
+2b4a941e14d66e8d
+30df2a1329afee7c
+3566a89506b37051
+4e3f0d15bea0fdcb
+64191c2736094ba8
+69ff88e95af1853a
+78d4bb0afef93ca9
+7fa91d8e5035a851
+955e1f53ed0cca01
+aa06d53706aed779
+b5df48ffb77fef86
+d78a62a1cc2012ca
+db0952855e664e6b
+fb8ca12b365e7dfe
+fde47eab8d898151

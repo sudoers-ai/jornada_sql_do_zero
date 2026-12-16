@@ -1,0 +1,5 @@
+# O resultado certo, em hash: a consulta-resposta não fica no repositório (feito por scripts/esperado.sh).
+colunas: pedidos|faturamento
+ordem: nao
+linhas: 1
+6c146f9d69ffb8b6
