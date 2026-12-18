@@ -12,7 +12,10 @@
 set -uo pipefail
 cd "$(dirname "$0")/.." && . scripts/comum.sh
 S="${1:-}"
-[ -z "$S" ] || S=$(cd "$S" && pwd) || exit 1
+if [ -n "$S" ]; then
+  S0="$S"
+  S=$(cd "$S" 2>/dev/null && pwd) || { echo "A pasta de soluções não existe: $S0" >&2; exit 1; }
+fi
 banco_no_ar || { echo "❌ $(por_que_fora)"; exit 1; }
 guarda=$(mktemp -d)
 for x in .cenarios chamados; do [ -e "$x" ] && cp -a "$x" "$guarda/"; done
