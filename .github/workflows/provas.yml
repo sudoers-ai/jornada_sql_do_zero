@@ -4,15 +4,15 @@
 #                        dos textos (familia fixada, elenco e sem "moeda"/"pontos").
 # As solucoes/respostas NAO ficam neste repositorio publico: a prova privada
 # (testar-com-solucao SOLUCOES=<pasta>) roda so no repositorio privado de provas.
-# Este workflow NAO roda em pull_request: so por workflow_dispatch (a mao) e em
-# tag, num runner limpo do GitHub. Nenhum passo imprime solucao nem gabarito.
+# Roda em push na main, em pull_request e por workflow_dispatch (a mao), num
+# runner limpo do GitHub. Nenhum passo imprime solucao nem gabarito.
 name: provas
 
 on:
-  workflow_dispatch:
   push:
-    tags:
-      - '**'
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
 
 jobs:
   prova-publica:
