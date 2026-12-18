@@ -7,6 +7,11 @@
 Uma tabela de verdade tem milhares de linhas e dezenas de colunas, e quase nunca você quer tudo. Você
 quer **algumas colunas** (as que vão depois do `SELECT`) de **algumas linhas** (as que passam no `WHERE`).
 
+> 📺 **Para assistir antes** (opcional). Na playlist **[Curso de SQL Básico](https://www.youtube.com/watch?v=aQd5_vcn18U&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ)** (PostgreSQL), as aulas que ensinam o SQL desta etapa:
+>
+> - [SQL Básico 07 - Usando os Operadores](https://www.youtube.com/watch?v=L2yPSbdaODw&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (8 min)
+> - [SQL Básico 08 - Usando WHERE e o ORDER BY](https://www.youtube.com/watch?v=ZNzAN_MbaNw&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (15 min)
+
 ## Passo a passo
 
 Os exemplos rodam no psql: abra com `make psql` e, no fim, saia com `\q`.

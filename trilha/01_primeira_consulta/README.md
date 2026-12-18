@@ -11,6 +11,11 @@ a resposta.
 
 Nesta etapa você sobe o banco da loja da Liga, entra nele e faz a primeira pergunta.
 
+> 📺 **Para assistir antes** (opcional). Na playlist **[Curso de SQL Básico](https://www.youtube.com/watch?v=aQd5_vcn18U&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ)** (PostgreSQL), as aulas que ensinam o SQL desta etapa:
+>
+> - [SQL Básico 04 - Leitura Otimizada com SELECT](https://www.youtube.com/watch?v=Y6LnIujlbhc&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (26 min)
+> - [SQL Básico 05 - Acessando tabelas com FROM](https://www.youtube.com/watch?v=Kf0NUbhKmjI&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (3 min)
+
 ## Passo a passo
 
 **1. Suba o banco:**

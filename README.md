@@ -94,6 +94,37 @@ Em cada etapa, você escreve a sua consulta num arquivo da pasta `meu/` (`meu/e1
 vê o resultado com `make rodar e=N` e confere com `make conferir e=N`. A conferência roda a consulta e
 compara o **resultado** com o esperado: vale qualquer jeito de escrever que chegue nele.
 
+## 📺 Aulas em vídeo
+
+As aulas desta disciplina são a playlist **[Curso de SQL Básico](https://www.youtube.com/watch?v=aQd5_vcn18U&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ)** do canal TalkSudoers, no PostgreSQL, o mesmo banco da trilha. Veja na ordem da playlist: comece pela abertura e pela de preparar o ambiente, e depois acompanhe a trilha. Cada aula abaixo diz a que etapa ela ajuda; as que vão além da trilha ficam em **Para ir além**.
+
+- [Do SQL ao Machine Learning: sua Jornada em Dados começa aqui](https://www.youtube.com/watch?v=aQd5_vcn18U&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (2 min) — a abertura da Jornada em Dados: por onde você vai passar (antes da etapa 1)
+- [SQL Básico - Preparando o Ambiente do curso](https://www.youtube.com/watch?v=CUXjOlbPkvY&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (2 min) — prepara o ambiente para começar, como o `make subir` (antes da etapa 1)
+- [SQL Básico 04 - Leitura Otimizada com SELECT](https://www.youtube.com/watch?v=Y6LnIujlbhc&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (26 min) — o `SELECT`, que escolhe colunas e linhas: a primeira consulta da etapa 1
+- [SQL Básico 05 - Acessando tabelas com FROM](https://www.youtube.com/watch?v=Kf0NUbhKmjI&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (3 min) — o `FROM`, de onde os dados vêm: a primeira consulta da etapa 1
+- [SQL Básico 07 - Usando os Operadores](https://www.youtube.com/watch?v=L2yPSbdaODw&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (8 min) — `=`, `>`, `<`, `AND`, `OR`, `LIKE`: os operadores do filtro da etapa 2
+- [SQL Básico 08 - Usando WHERE e o ORDER BY](https://www.youtube.com/watch?v=ZNzAN_MbaNw&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (15 min) — o `WHERE` que filtra linhas na etapa 2, e já adianta o `ORDER BY` da etapa 3
+- [SQL Básico 09 - ORDER BY](https://www.youtube.com/watch?v=Fc2p-uj7W4c&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (3 min) — ordenar o resultado, como na etapa 3
+- [SQL Básico 19 - Fazendo Join's](https://www.youtube.com/watch?v=HuS5hTzjzTI&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (10 min) — juntar tabelas, o assunto da etapa 5
+- [SQL Básico 21 - Usando GROUP BY e HAVING](https://www.youtube.com/watch?v=OqJ2-qvVWQk&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (6 min) — contar e somar por grupo, o coração da etapa 4
+
+### Para ir além
+
+Estas aulas continuam a playlist além da trilha; valem quando você quiser seguir no SQL:
+
+- [SQL Básico 06 - Teoria de Conjuntos](https://www.youtube.com/watch?v=YEskDoibdBQ&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (4 min) — por que uma consulta devolve um conjunto de linhas
+- [SQL Básico 10 - Inserção de Dados](https://www.youtube.com/watch?v=Hj2rkoiW8WY&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (6 min) — `INSERT`: colocar linhas novas
+- [SQL Básico 11 - Atualização de Dados](https://www.youtube.com/watch?v=u8C4WDZ1y5s&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (7 min) — `UPDATE`: mudar linhas que já existem
+- [SQL Básico 12 - Remoção de Dados](https://www.youtube.com/watch?v=qQ4PyIbYOnk&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (3 min) — `DELETE`: apagar linhas
+- [SQL Básico 13 - Movimentação Avançada de Dados](https://www.youtube.com/watch?v=29w-Y5MdEdM&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (5 min) — mover dados entre tabelas
+- [SQL Básico 14 - Usando COPY](https://www.youtube.com/watch?v=IjQGM_DVEyE&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (9 min) — carregar muitos dados de um arquivo de uma vez
+- [SQL Básico 15 - Fazendo DDL's](https://www.youtube.com/watch?v=BRz-hU7FLr0&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (14 min) — `CREATE`, `ALTER` e `DROP`: criar e mudar tabelas
+- [SQL Básico 16 - Criando Visões e Esquemas](https://www.youtube.com/watch?v=bCsTWI1luyc&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (8 min) — `VIEW` e `SCHEMA` para organizar o banco
+- [SQL Básico 17 - Usando SEQUENCES](https://www.youtube.com/watch?v=5Eu1-3-GqdM&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (6 min) — o contador por trás das chaves que crescem sozinhas
+- [SQL Básico 18 - Usando sub consultas](https://www.youtube.com/watch?v=Y7SjN4LljfI&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (6 min) — uma consulta dentro de outra
+- [SQL Básico 20 - Usando funções](https://www.youtube.com/watch?v=QPctU8Cu-M8&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (10 min) — funções para transformar e calcular valores
+- [SQL Básico 22 - Window Function](https://www.youtube.com/watch?v=Crspo97jZno&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (10 min) — cálculos que olham as linhas vizinhas, sem agrupar
+
 ## 🧭 Onde eu parei? Fiz certo?
 
 * `make status`: o banco, as etapas feitas, os chamados e o próximo passo.

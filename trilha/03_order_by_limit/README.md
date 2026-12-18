@@ -8,6 +8,10 @@ O banco não promete ordem nenhuma: se você não pede, as linhas vêm na ordem 
 ele. Para ver do mais caro para o mais barato, ou os pedidos mais recentes primeiro, você pede com
 `ORDER BY`. E para ficar só com os primeiros da lista, `LIMIT`.
 
+> 📺 **Para assistir antes** (opcional). Na playlist **[Curso de SQL Básico](https://www.youtube.com/watch?v=aQd5_vcn18U&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ)** (PostgreSQL), as aulas que ensinam o SQL desta etapa:
+>
+> - [SQL Básico 09 - ORDER BY](https://www.youtube.com/watch?v=Fc2p-uj7W4c&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (3 min)
+
 ## Passo a passo
 
 Os exemplos rodam no psql: abra com `make psql` e, no fim, saia com `\q`.
