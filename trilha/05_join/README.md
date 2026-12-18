@@ -9,6 +9,10 @@ item sabe o `id_produto`, mas não a categoria. Repetir o nome do cliente em cad
 e erro: se ele muda, é preciso mudar em todo lugar. Para ver tudo junto, você junta as tabelas na
 hora da consulta, com `JOIN`.
 
+> 📺 **Para assistir antes** (opcional). Na playlist **[Curso de SQL Básico](https://www.youtube.com/watch?v=aQd5_vcn18U&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ)** (PostgreSQL), as aulas que ensinam o SQL desta etapa:
+>
+> - [SQL Básico 19 - Fazendo Join's](https://www.youtube.com/watch?v=HuS5hTzjzTI&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (10 min)
+
 ## Passo a passo
 
 Os exemplos rodam no psql: abra com `make psql` e, no fim, saia com `\q`. As consultas de várias linhas

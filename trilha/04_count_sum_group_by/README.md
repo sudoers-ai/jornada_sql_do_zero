@@ -8,6 +8,10 @@ Muita pergunta do dia a dia não é "quais", é "quantos" e "quanto": quantos cl
 vendemos. As funções de agregação resumem muitas linhas numa só: `count` conta, `sum` soma, `avg` tira
 a média. E com `GROUP BY` sai uma linha por grupo: quanto em cada estado, em cada status.
 
+> 📺 **Para assistir antes** (opcional). Na playlist **[Curso de SQL Básico](https://www.youtube.com/watch?v=aQd5_vcn18U&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ)** (PostgreSQL), as aulas que ensinam o SQL desta etapa:
+>
+> - [SQL Básico 21 - Usando GROUP BY e HAVING](https://www.youtube.com/watch?v=OqJ2-qvVWQk&list=PLD3-a_5KsN3nuXukrq8kCYtxnZR4FD2nJ) (6 min)
+
 ## Passo a passo
 
 Os exemplos rodam no psql: abra com `make psql` e, no fim, saia com `\q`.
