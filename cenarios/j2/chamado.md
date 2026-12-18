@@ -1,6 +1,6 @@
 # Quem está sem telefone?
 
-**De:** Marta, do Atendimento
+**De:** Carla, do Atendimento
 
 > Vou mandar um e-mail para quem não informou o telefone no cadastro, pedindo para
 > completar. A consulta em `chamados/j2.sql` devolve zero clientes, mas eu vejo gente

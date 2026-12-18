@@ -160,8 +160,8 @@ Cada chamado trabalha num arquivo seu, `chamados/<c>.sql`, e, quando precisa, nu
 esquema `chamados`, criada para ele. As tabelas do curso não mudam.
 
 > Quem é da Liga Sudoers (Os escolhidos) abre os chamados pela **Jornada**, na tela
-> **Meu trabalho**. Lá o chamado tem relógio, cada dica mostra o preço antes de abrir e
-> cada chamado resolvido vale 🪙 moedas da Liga.
+> **Meu trabalho**. Lá o chamado tem relógio, cada dica mostra o custo antes de abrir e
+> cada chamado resolvido vale tokens de conhecimento da Liga.
 
 > 👥 **Ainda não é da Liga?** Entre no grupo da Liga no WhatsApp e fale com o Cogno:
 > [chat do Cogno](https://chat.whatsapp.com/H4YLXAEe17L5ZasNJ1jmXf). É pelo Cogno que você entra na

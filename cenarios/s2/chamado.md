@@ -1,6 +1,6 @@
 # O reajuste ia subir o preço de tudo
 
-**De:** Paula, do Financeiro
+**De:** Rafaela, da Controladoria
 
 > O reajuste de 10% é só para os produtos da categoria Acessórios. O Caio escreveu o
 > script em `chamados/s2.sql`, para rodar na tabela de preços do site,

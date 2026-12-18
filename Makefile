@@ -11,7 +11,8 @@
 SHELL := /bin/bash
 CONTAINER := postgres_sql_do_zero
 
-.PHONY: ajuda subir parar psql rodar conferir status limpar cenario dica cenarios testar-cenarios testar-dicas testar-trilha
+.PHONY: ajuda subir parar psql rodar conferir status limpar cenario dica cenarios testar-cenarios testar-dicas testar-trilha \
+        testar-docs testar-sem-solucao testar-com-solucao
 
 ajuda:       ## mostra esta ajuda
 	@echo ""
@@ -65,3 +66,17 @@ testar-dicas: ## (manutencao) segue a dica 3 de cada chamado ao pe da letra, num
 
 testar-trilha: ## (manutencao) cada etapa reprova sem a resposta; s=PASTA confere que aprova com PASTA/eN.sql
 	@bash scripts/testar_trilha.sh $(s)
+
+# -------------------------------------------------------- provas (publico/privado)
+testar-docs: ## (manutencao) sentinela dos textos: familia fixada, sem latest, elenco fixo, sem "moeda"/"pontos"
+	@bash scripts/testar_docs.sh
+
+testar-sem-solucao: subir ## (prova publica) a trilha e os chamados reprovam sem solucao + conferencia dos textos
+	@$(MAKE) --no-print-directory testar-trilha
+	@$(MAKE) --no-print-directory testar-cenarios
+	@$(MAKE) --no-print-directory testar-docs
+
+testar-com-solucao: subir ## (prova privada) aplica as solucoes/respostas: aprovam (SOLUCOES=<pasta>)
+	@test -n "$(SOLUCOES)" || { echo "uso: make testar-com-solucao SOLUCOES=<pasta das solucoes>"; exit 1; }
+	@$(MAKE) --no-print-directory testar-trilha s="$(SOLUCOES)"
+	@$(MAKE) --no-print-directory testar-cenarios s="$(SOLUCOES)"
