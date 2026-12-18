@@ -185,3 +185,27 @@ Para quem mantém o repositório: [como os chamados são feitos](./cenarios/READ
 ---
 
 # ➡️ Comece em [trilha/01_primeira_consulta/README.md](./trilha/01_primeira_consulta/README.md)
+
+<!-- videos:inicio apoio -->
+## 🎬 Cortes de apoio
+
+Cortes rápidos sobre a história do SQL, o modelo relacional e os tipos de dados.
+
+**A história do SQL**
+
+- [Evolução da Linguagem SQL  História, Adeptos e Novos Comandos](https://www.youtube.com/shorts/QeGKUF3UvHM)
+- [A Evolução da Linguagem SQL  Do ANSI à ISO em 1986 e 1987](https://www.youtube.com/shorts/nYT1oPAyUbY)
+
+**O modelo relacional**
+
+- [Revolucionando o mundo dos bancos de dados A evolução do modelo relacional](https://www.youtube.com/shorts/fdaLBW1Mcv8)
+- [A Revolução dos Dados  O Modelo Relacional de Edgar Francod](https://www.youtube.com/shorts/5RAxQiVBPfY)
+- [A evolução dos bancos de dados relacionais do Ingress ao SQL Server](https://www.youtube.com/shorts/pVMM3L5VVHU)
+
+**Tipos de dados na prática**
+
+- [Engenheiro de Dados  Tudo sobre Tipagem de Dados](https://www.youtube.com/shorts/pyyE-6BX-rw)
+- [Desvendando os Tipos de Dados  Guia Completo para Iniciantes](https://www.youtube.com/shorts/fAVSGd-krfk)
+- [Transformação de Dados  Como Converter Small Int em Int e Vice Versa](https://www.youtube.com/shorts/VahaSybxQcs)
+- [Os melhores tipos de dados para armazenar textos e documentos no seu projeto](https://www.youtube.com/shorts/W7It7PTzA2o)
+<!-- videos:fim apoio -->
