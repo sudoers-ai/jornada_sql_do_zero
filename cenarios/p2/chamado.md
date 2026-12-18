@@ -1,6 +1,6 @@
 # O frete médio está alto demais
 
-**De:** Carla, da Logística
+**De:** Paulo, da Logística
 
 > Vou negociar com a transportadora e preciso do frete médio por pedido em cada
 > estado. A consulta em `chamados/p2.sql` dá entre R$ 16 e R$ 22, mas mais da metade

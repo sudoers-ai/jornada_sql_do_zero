@@ -1,6 +1,6 @@
 # A busca por cidade não acha ninguém
 
-**De:** Bia, do Marketing
+**De:** Marina, do Marketing
 
 > Vamos fazer um encontro da Liga em Belo Horizonte, e quero convidar quem assina a
 > nossa newsletter por lá. A lista está na tabela `chamados.inscritos`. A consulta que

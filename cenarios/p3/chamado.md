@@ -1,6 +1,6 @@
 # As vendas de novembro perderam um dia
 
-**De:** Davi, do Financeiro
+**De:** Rafaela, da Controladoria
 
 > O fechamento de novembro diz 38 pedidos, mas o sistema da loja mostra mais. A
 > consulta do fechamento está em `chamados/p3.sql`. Desconfio do último dia do mês:

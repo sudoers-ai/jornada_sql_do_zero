@@ -1,6 +1,6 @@
 # O faturamento por estado quase triplicou
 
-**De:** Eduardo, da Diretoria
+**De:** Teresa, diretora de Operações
 
 > O relatório de faturamento por estado quase triplicou de uma semana para outra,
 > logo depois que o Caio acrescentou a coluna de itens vendidos. Eu queria que fosse

@@ -1,6 +1,6 @@
 # O painel diz que temos menos clientes
 
-**De:** Rui, do Comercial
+**De:** Eduardo, da Diretoria Comercial
 
 > O painel de clientes por estado soma 36 clientes, mas o cadastro tem 40. A consulta
 > do painel está em `chamados/p1.sql`: ela veio pronta do relatório da newsletter, e

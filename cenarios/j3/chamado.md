@@ -1,6 +1,6 @@
 # Os produtos mais caros estão errados
 
-**De:** Leo, de Compras
+**De:** Paulo, da Logística
 
 > O fornecedor novo mandou o catálogo, e eu carreguei na tabela
 > `chamados.catalogo_fornecedor`. Quero os 5 produtos mais caros, para negociar desconto

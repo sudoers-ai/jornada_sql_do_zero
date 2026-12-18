@@ -9,7 +9,7 @@ name: jornada_sql_do_zero
 
 services:
   postgres:
-    image: postgres:16
+    image: pgvector/pgvector:pg16
     container_name: postgres_sql_do_zero
     environment:
       POSTGRES_USER: sudoers

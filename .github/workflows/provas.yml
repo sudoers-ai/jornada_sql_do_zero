@@ -1,0 +1,23 @@
+# Prova publica da disciplina (roda nos servidores gratuitos do GitHub).
+# SQL do zero sobe um PostgreSQL em container (make subir) e roda a prova publica:
+#   testar-sem-solucao = a trilha e os chamados reprovam sem solucao + a sentinela
+#                        dos textos (familia fixada, elenco e sem "moeda"/"pontos").
+# As solucoes/respostas NAO ficam neste repositorio publico: a prova privada
+# (testar-com-solucao SOLUCOES=<pasta>) roda so no repositorio privado de provas.
+# Roda em push na main, em pull_request e por workflow_dispatch (a mao), num
+# runner limpo do GitHub. Nenhum passo imprime solucao nem gabarito.
+name: provas
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  prova-publica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: testar sem solucao (sobe o banco em container e confere a trilha, os chamados e os textos)
+        run: make testar-sem-solucao

@@ -1,6 +1,6 @@
 # Os clientes que nunca compraram sumiram
 
-**De:** Elisa, do CRM
+**De:** Clara, do CRM
 
 > Quero mandar um cupom de primeira compra para quem se cadastrou e nunca comprou. A
 > consulta de pedidos por cliente, em `chamados/s1.sql`, não mostra ninguém com zero

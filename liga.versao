@@ -1,0 +1,5 @@
+# A familia de imagens da Liga a que esta disciplina pertence.
+# SQL do zero usa os PROPRIOS dados didaticos (banco/liga.sql), carregados num
+# PostgreSQL em container; nao carrega um momento da Liga. Por isso ha FAMILIA
+# (a que familia a disciplina pertence) e NAO MOMENTO.
+FAMILIA=2027.1
