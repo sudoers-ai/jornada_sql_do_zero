@@ -24,8 +24,7 @@ Regras:
 ## O esperado
 
 O `esperado.txt` guarda as colunas e um hash de cada linha certa; a consulta-resposta não fica no
-repositório, que é público. As respostas ficam fora dele (no MBA, em
-`jornada_mba/solucoes/jornada_sql_do_zero/`). Para gerar de novo, com o banco no ar (e, num chamado,
+repositório, que é público. As respostas ficam fora dele. Para gerar de novo, com o banco no ar (e, num chamado,
 com o chamado aberto, para as tabelas dele existirem):
 
 ```bash
