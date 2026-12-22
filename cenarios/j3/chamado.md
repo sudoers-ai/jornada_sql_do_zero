@@ -3,8 +3,8 @@
 **De:** Paulo, da Logística
 
 > O fornecedor novo mandou o catálogo, e eu carreguei na tabela
-> `chamados.catalogo_fornecedor`. Quero os 5 produtos mais caros, para negociar desconto
-> primeiro. A consulta em `chamados/j3.sql` diz que o mais caro custa R$ 99,90, mas tem
+> `chamados.catalogo_fornecedor`. Quero os 5 produtos mais caros, para Compras negociar
+> desconto primeiro. A consulta em `chamados/j3.sql` diz que o mais caro custa R$ 99,90, mas tem
 > cadeira de mais de mil reais nessa lista. Não mude a tabela: o catálogo vem assim do
 > fornecedor todo mês.
 
