@@ -1,5 +1,8 @@
 # 🧮 Liga Sudoers — SQL do zero
 
+> 🗺️ **Na Jornada, este curso é «A contagem que levava a manhã inteira».** A primeira de SQL, para quem nunca escreveu uma consulta: SELECT, WHERE, ORDER BY, GROUP BY e JOIN no PostgreSQL, em 5 etapas e 9 chamados do dia a dia da Liga.
+> Veja onde ele fica no [Mapa da Jornada](https://sudoers-ai.github.io/#/mapa/jornada_sql_do_zero) e [como a Jornada funciona](https://sudoers-ai.github.io/#/como).
+
 > A primeira disciplina de SQL da Liga Sudoers, para quem nunca escreveu uma consulta. Você
 > sobe um banco PostgreSQL de verdade, num container, e faz perguntas aos dados da loja da
 > Liga, que entrega em SP, MG e RJ: clientes, produtos e pedidos. Depois dela vem a
