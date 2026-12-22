@@ -21,9 +21,9 @@ elif [ "$fam" = "latest" ]; then fal "FAMILIA nao pode ser latest"
 else ok "liga.versao fixa a familia $fam"; fi
 
 marca=":lat""est"
-if grep -rnI "$marca" Makefile .github 2>/dev/null; then
+if grep -rnI "$marca" Makefile .github docker-compose*.yml 2>/dev/null; then
   fal "ha referencia a uma imagem $marca"
-else ok "nenhuma imagem $marca no Makefile nem no workflow"; fi
+else ok "nenhuma imagem $marca no Makefile, no workflow nem no compose"; fi
 
 links_ok=1
 while read -r m; do
@@ -39,9 +39,10 @@ alvos=(README.md cenarios/README.md)
 for f in trilha/*/README.md cenarios/*/chamado.md cenarios/*/dica*.md; do
   [ -f "$f" ] && alvos+=("$f")
 done
-if grep -ni -e 'moeda' -e 'pontos' -e '🪙' "${alvos[@]}" >/dev/null 2>&1; then
+proibidas=(-e 'moeda' -e '(^|[^[:alnum:]-])pontos' -e '🪙')   # "dois-pontos" nao conta
+if grep -Eni "${proibidas[@]}" "${alvos[@]}" >/dev/null 2>&1; then
   fal "a palavra moeda/pontos (ou o icone) aparece no texto do aluno ou do remetente:"
-  grep -ni -e 'moeda' -e 'pontos' -e '🪙' "${alvos[@]}" 2>/dev/null | sed 's/^/     /'
+  grep -Eni "${proibidas[@]}" "${alvos[@]}" 2>/dev/null | sed 's/^/     /'
 else ok "o texto do aluno e do remetente nao fala em moeda nem pontos"; fi
 
 # cada chamado e assinado pela pessoa fixa do elenco (LIGA_ELENCO_E_ANCORAS)
@@ -70,7 +71,8 @@ done
 [ "$elenco_ok" -eq 1 ] && ok "os 9 chamados seguem o elenco fixo da Liga"
 
 # as secoes de video geradas (videos.yml) batem com o catalogo (so python3)
-if python3 gerar_videos.py --conferir >/dev/null 2>&1; then ok "as secoes de video batem com o catalogo"
+if ! command -v python3 >/dev/null 2>&1; then fal "falta o python3 nesta máquina: não deu para conferir as seções de vídeo"
+elif python3 gerar_videos.py --conferir >/dev/null 2>&1; then ok "as secoes de video batem com o catalogo"
 else fal "as secoes de video nao batem com o catalogo (rode: python3 gerar_videos.py --conferir)"; fi
 
 echo
