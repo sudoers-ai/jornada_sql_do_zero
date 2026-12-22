@@ -53,7 +53,9 @@ terminal de novo. Mac: instale o [Docker Desktop](https://www.docker.com/product
 
 ## ▶️ Começando em 5 minutos
 
-**1. Baixe o repositório.** Pela Jornada, clique em **Instalar** na disciplina. No terminal, uma linha de cada vez:
+**1. Baixe o repositório.** Na sua Jornada, clique em **Instalar** em **SQL do zero** e depois em
+**Abrir**. Prefere o terminal, em vez do clique? Abra outra janela (no Windows, o **Ubuntu**, pelo
+menu Iniciar, e não o PowerShell) e digite, uma linha de cada vez:
 
 ```bash
 mkdir -p ~/jornada
@@ -64,7 +66,10 @@ cd jornada_sql_do_zero
 
 É a mesma pasta do botão **Instalar**, então a Jornada reconhece a cópia. Se ela já estiver aberta, recarregue a página.
 
-**2. Veja os comandos:** `make ajuda`. Saída esperada: a lista, começando por `make ajuda`.
+Já baixou em outra pasta e ainda não clicou em **Instalar**? Mova a pasta do curso para `~/jornada` e recarregue a página. Se já clicou, peça ajuda na Recepção da Liga antes de mover.
+
+**2. Veja os comandos:** digite `make ajuda` no terminal da disciplina, dentro da Jornada, ou na
+janela do passo 1 (no Windows, o **Ubuntu**). Saída esperada: a lista, começando por `make ajuda`.
 
 > **Se deu errado:** "make: command not found" quer dizer que falta o `make` (veja os pré-requisitos).
 
@@ -100,6 +105,8 @@ cada consulta é o mesmo na máquina de todo mundo. Eles estão em `banco/liga.s
 Em cada etapa, você escreve a sua consulta num arquivo da pasta `meu/` (`meu/e1.sql`, `meu/e2.sql`...),
 vê o resultado com `make rodar e=N` e confere com `make conferir e=N`. A conferência roda a consulta e
 compara o **resultado** com o esperado: vale qualquer jeito de escrever que chegue nele.
+
+Para a entrega contar, clique em **Conferir** no app da Jornada. O `make conferir` no terminal serve para você ver o que falta.
 
 ## 📺 Aulas em vídeo
 
