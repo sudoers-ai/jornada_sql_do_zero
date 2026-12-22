@@ -102,7 +102,7 @@ make conferir e=1
 ```
 
 Saída esperada: **✅ Etapa 1 conferida**. Na Jornada, o **Conferir** da tela **Meu trabalho** roda este
-mesmo comando.
+mesmo comando, e é ele que conta para a entrega.
 
 ---
 
