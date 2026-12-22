@@ -106,7 +106,7 @@ Em cada etapa, você escreve a sua consulta num arquivo da pasta `meu/` (`meu/e1
 vê o resultado com `make rodar e=N` e confere com `make conferir e=N`. A conferência roda a consulta e
 compara o **resultado** com o esperado: vale qualquer jeito de escrever que chegue nele.
 
-Para a entrega contar, clique em **Conferir** no app da Jornada. O `make conferir` no terminal serve para você ver o que falta. No fim, em **Meu trabalho**, clique em **Entregar**, depois em **Copiar a chave**, e cole a chave no grupo da Liga, e não no privado do Oráculo.
+Para a entrega contar, clique em **Conferir** no app da Jornada. O `make conferir` no terminal serve para você ver o que falta. No fim, em **Meu trabalho**, clique em **Entregar**, depois em **Copiar a chave**, e cole a chave no grupo da Liga, e não no privado do Oráculo. O Cogno faz uma pergunta: segure a mensagem dele, toque em **Responder** e mande só a letra. Ele devolve um crédito (começa com `CREDITO-`): cole no mesmo campo **Código do Cogno**.
 
 ## 📺 Aulas em vídeo
 
