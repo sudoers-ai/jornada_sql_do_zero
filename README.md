@@ -41,7 +41,7 @@ Use o **Ubuntu do WSL2** com o **Docker Desktop**, e não o PowerShell. Se ainda
 abra o PowerShell como administrador, rode `wsl --install`, reinicie e abra o **Ubuntu** pelo menu
 Iniciar. Instale o [Docker Desktop](https://www.docker.com/products/docker-desktop/) e, nas
 configurações dele, ligue **Resources → WSL integration** para o Ubuntu. Dentro do Ubuntu:
-`sudo apt update && sudo apt install -y git make`. Clone o repositório na sua pasta do Ubuntu (`~`),
+`sudo apt update && sudo apt install -y git make`. Clone o repositório na pasta `~/jornada` do Ubuntu,
 e não em `/mnt/c`: lá tudo fica lento.
 
 ### 🐧 Estou no Linux ou no Mac
@@ -53,14 +53,23 @@ terminal de novo. Mac: instale o [Docker Desktop](https://www.docker.com/product
 
 ## ▶️ Começando em 5 minutos
 
-**1. Baixe o repositório.** Pela Jornada, clique em **Instalar** na disciplina. No terminal:
+**1. Baixe o repositório.** Na sua Jornada, clique em **Instalar** em **SQL do zero** e depois em
+**Abrir**. Prefere o terminal, em vez do clique? Abra outra janela (no Windows, o **Ubuntu**, pelo
+menu Iniciar, e não o PowerShell) e digite, uma linha de cada vez:
 
 ```bash
+mkdir -p ~/jornada
+cd ~/jornada
 git clone https://github.com/sudoers-ai/jornada_sql_do_zero.git
 cd jornada_sql_do_zero
 ```
 
-**2. Veja os comandos:** `make ajuda`. Saída esperada: a lista, começando por `make ajuda`.
+É a mesma pasta do botão **Instalar**, então a Jornada reconhece a cópia. Se ela já estiver aberta, recarregue a página.
+
+Já baixou em outra pasta e ainda não clicou em **Instalar**? No terminal, crie a pasta com `mkdir -p ~/jornada`, mova o curso com `mv ~/jornada_sql_do_zero ~/jornada/` (se você baixou em outro lugar, troque `~/jornada_sql_do_zero` por ele) e recarregue a página. Se já clicou, peça ajuda na Recepção da Liga antes de mover.
+
+**2. Veja os comandos:** digite `make ajuda` no terminal da disciplina, dentro da Jornada, ou na
+janela do passo 1 (no Windows, o **Ubuntu**). Saída esperada: a lista, começando por `make ajuda`.
 
 > **Se deu errado:** "make: command not found" quer dizer que falta o `make` (veja os pré-requisitos).
 
@@ -96,6 +105,8 @@ cada consulta é o mesmo na máquina de todo mundo. Eles estão em `banco/liga.s
 Em cada etapa, você escreve a sua consulta num arquivo da pasta `meu/` (`meu/e1.sql`, `meu/e2.sql`...),
 vê o resultado com `make rodar e=N` e confere com `make conferir e=N`. A conferência roda a consulta e
 compara o **resultado** com o esperado: vale qualquer jeito de escrever que chegue nele.
+
+Para a entrega contar, clique em **Conferir** no app da Jornada. O `make conferir` no terminal serve para você ver o que falta. No fim, em **Meu trabalho**, clique em **Entregar**, depois em **Copiar a chave**, e cole a chave no grupo da Liga, e não no privado do Oráculo. O Cogno pode fazer uma pergunta: segure a mensagem dele, toque em **Responder** e mande só a letra. Depois ele devolve o crédito (começa com `CREDITO-`): copie a mensagem inteira e cole no campo **Código do Cogno**, em **Meu trabalho**.
 
 ## 📺 Aulas em vídeo
 
